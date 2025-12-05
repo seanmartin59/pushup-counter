@@ -1,0 +1,53 @@
+body {
+    background-image: url("pushup.jpg");
+    background-size: cover;
+    font-family: "Racing", Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 5px black;
+    text-align: center;
+    height: 100vh;
+}
+
+@font-face {
+    font-family: "Racing";
+    src: url(pro-racing.regular.otf) format("opentype");
+}
+
+.container {
+    max-width: 80%;
+    margin: auto;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    font-family: "Racing", Verdana, Geneva, Tahoma, sans-serif;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: #b0b3A9;
+    box-shadow: 0 0 5px white;
+}
+
+#save-btn {
+    background: #CA230F;
+    box-shadow: 0 0 5px white;
+}
+
